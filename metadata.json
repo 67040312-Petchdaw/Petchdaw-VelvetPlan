@@ -1,0 +1,6 @@
+{
+  "name": "VelvetPlan — Student Planner",
+  "description": "แอปวางแผนการเรียนสำหรับนักเรียนและนักศึกษา จัดการตารางเรียน การบ้าน และปฏิทินกำหนดส่งงานในเบราว์เซอร์",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
